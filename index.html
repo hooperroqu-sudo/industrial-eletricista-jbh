@@ -9,7 +9,6 @@
   <meta name="author" content="JBH Eletricista Industrial LTDA" />
   <meta name="robots" content="index, follow" />
 
-  <!-- Open Graph -->
   <meta property="og:title" content="JBH Eletricista Industrial — Loja de Materiais e Serviços Elétricos" />
   <meta property="og:description" content="18 anos de experiência em instalação e manutenção elétrica industrial. Suzano/SP." />
   <meta property="og:type" content="website" />
@@ -135,10 +134,7 @@
         <h2>Categorias</h2>
         <p>Navegue pelas linhas de produtos que trabalhamos.</p>
       </header>
-
-      <div class="categories" id="categoriesGrid">
-        <!-- preenchido via JS -->
-      </div>
+      <div class="categories" id="categoriesGrid"></div>
     </div>
   </section>
 
@@ -149,15 +145,8 @@
         <h2>Produtos em destaque</h2>
         <p>Seleção dos itens mais procurados. Filtre por categoria ou busque pelo nome.</p>
       </header>
-
-      <div class="filters" id="filters">
-        <!-- botões de filtro injetados via JS -->
-      </div>
-
-      <div class="products" id="productsGrid">
-        <!-- cards de produto via JS -->
-      </div>
-
+      <div class="filters" id="filters"></div>
+      <div class="products" id="productsGrid"></div>
       <p class="empty" id="emptyProducts" hidden>Nenhum produto encontrado para sua busca. 😕</p>
     </div>
   </section>
@@ -322,7 +311,7 @@
       <div>
         <h4>Institucional</h4>
         <ul>
-          <li><a href="#privacidade" id="openPrivacy">Política de Privacidade</a></li>
+          <li><button class="link-btn" id="openPrivacy" type="button">Política de Privacidade</button></li>
           <li><a href="#contato">Fale conosco</a></li>
         </ul>
       </div>
@@ -343,8 +332,10 @@
     </div>
   </footer>
 
-  <!-- ===================== CARRINHO (SIDEBAR) ===================== -->
+  <!-- ===================== OVERLAY ===================== -->
   <div class="overlay" id="overlay" hidden></div>
+
+  <!-- ===================== CARRINHO ===================== -->
   <aside class="cart" id="cart" aria-hidden="true" aria-label="Carrinho de compras">
     <header class="cart__head">
       <h2>Seu carrinho</h2>
@@ -368,7 +359,7 @@
     <div class="modal__panel" role="document">
       <header class="modal__head">
         <h2 id="privacyTitle">Política de Privacidade</h2>
-        <button class="icon-btn" aria-label="Fechar" data-close-modal>✕</button>
+        <button class="icon-btn icon-btn--light" aria-label="Fechar" data-close-modal>✕</button>
       </header>
       <div class="modal__body">
 
