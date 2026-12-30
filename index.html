@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a2540" />
+  <meta name="description" content="JBH Eletricista Industrial LTDA — Instalação e manutenção elétrica industrial em Suzano/SP. Materiais elétricos, ferramentas, painéis, disjuntores e serviços especializados. Atendimento há 18 anos." />
+  <meta name="keywords" content="eletricista industrial, materiais elétricos, Suzano, painel elétrico, disjuntor, instalação elétrica industrial, manutenção elétrica" />
+  <meta name="author" content="JBH Eletricista Industrial LTDA" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="JBH Eletricista Industrial — Loja de Materiais e Serviços Elétricos" />
+  <meta property="og:description" content="18 anos de experiência em instalação e manutenção elétrica industrial. Suzano/SP." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+
+  <title>JBH Eletricista Industrial — Materiais Elétricos e Serviços | Suzano/SP</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== TOPBAR ===================== -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span class="topbar__item">⚡ <strong>18 anos</strong> de mercado desde 2008</span>
+      <span class="topbar__item">📞 <a href="tel:+551147474932">(11) 4747-4932</a></span>
+      <span class="topbar__item">✉️ <a href="mailto:felix.oliveira@hospitalsaosebastiao.com.br">felix.oliveira@hospitalsaosebastiao.com.br</a></span>
+    </div>
+  </div>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="JBH Eletricista Industrial — Início">
+        <span class="logo__mark">⚡</span>
+        <span class="logo__text">
+          <strong>JBH</strong>
+          <small>Eletricista Industrial</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navegação principal">
+        <a href="#top">Início</a>
+        <a href="#categorias">Categorias</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" id="searchToggle" aria-label="Buscar produtos" title="Buscar">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        </button>
+        <button class="icon-btn cart-btn" id="cartToggle" aria-label="Abrir carrinho" title="Carrinho">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== BUSCA ===================== -->
+  <div class="search-bar" id="searchBar" hidden>
+    <div class="container search-bar__inner">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      <input type="search" id="searchInput" placeholder="Buscar por disjuntor, cabo, painel, contator..." aria-label="Buscar produtos" />
+      <button class="link-btn" id="searchClose">Fechar</button>
+    </div>
+  </div>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="top">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <span class="badge">⚡ Desde 2008 — Suzano/SP</span>
+        <h1>Materiais elétricos <span class="hl">industriais</span> e serviços de <span class="hl">instalação e manutenção</span></h1>
+        <p class="hero__lead">
+          Há <strong>18 anos</strong> atendendo indústrias, comércios e residências com produtos de qualidade,
+          técnicos especializados e atendimento direto. Tudo o que sua instalação precisa — em um só lugar.
+        </p>
+        <div class="hero__cta">
+          <a href="#produtos" class="btn btn--primary">Ver Produtos</a>
+          <a href="#contato" class="btn btn--ghost">Solicitar Orçamento</a>
+        </div>
+        <ul class="hero__stats">
+          <li><strong>18+</strong><span>anos de experiência</span></li>
+          <li><strong>500+</strong><span>clientes atendidos</span></li>
+          <li><strong>24h</strong><span>resposta em orçamentos</span></li>
+        </ul>
+      </div>
+      <div class="hero__art" aria-hidden="true">
+        <div class="bolt">⚡</div>
+        <div class="ring ring--1"></div>
+        <div class="ring ring--2"></div>
+        <div class="ring ring--3"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== BENEFÍCIOS ===================== -->
+  <section class="benefits" aria-label="Vantagens">
+    <div class="container benefits__grid">
+      <article class="benefit">
+        <div class="benefit__icon">🛡️</div>
+        <h3>Produtos certificados</h3>
+        <p>Itens com selo INMETRO e garantia de fábrica.</p>
+      </article>
+      <article class="benefit">
+        <div class="benefit__icon">🚚</div>
+        <h3>Entrega regional</h3>
+        <p>Entregas em Suzano, Alto Tietê e região.</p>
+      </article>
+      <article class="benefit">
+        <div class="benefit__icon">🔧</div>
+        <h3>Equipe especializada</h3>
+        <p>Eletricistas com NR-10 e NR-35 em dia.</p>
+      </article>
+      <article class="benefit">
+        <div class="benefit__icon">💳</div>
+        <h3>Pagamento facilitado</h3>
+        <p>Pix, cartão, boleto e condições para empresas.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== CATEGORIAS ===================== -->
+  <section class="section" id="categorias">
+    <div class="container">
+      <header class="section__head">
+        <h2>Categorias</h2>
+        <p>Navegue pelas linhas de produtos que trabalhamos.</p>
+      </header>
+
+      <div class="categories" id="categoriesGrid">
+        <!-- preenchido via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PRODUTOS ===================== -->
+  <section class="section section--alt" id="produtos">
+    <div class="container">
+      <header class="section__head">
+        <h2>Produtos em destaque</h2>
+        <p>Seleção dos itens mais procurados. Filtre por categoria ou busque pelo nome.</p>
+      </header>
+
+      <div class="filters" id="filters">
+        <!-- botões de filtro injetados via JS -->
+      </div>
+
+      <div class="products" id="productsGrid">
+        <!-- cards de produto via JS -->
+      </div>
+
+      <p class="empty" id="emptyProducts" hidden>Nenhum produto encontrado para sua busca. 😕</p>
+    </div>
+  </section>
+
+  <!-- ===================== SERVIÇOS ===================== -->
+  <section class="section" id="servicos">
+    <div class="container">
+      <header class="section__head">
+        <h2>Serviços especializados</h2>
+        <p>Além de produtos, executamos instalação e manutenção elétrica industrial.</p>
+      </header>
+
+      <div class="services">
+        <article class="service">
+          <div class="service__icon">🏭</div>
+          <h3>Instalação industrial</h3>
+          <p>Montagem de painéis, quadros de distribuição, comandos e infraestrutura elétrica completa.</p>
+        </article>
+        <article class="service">
+          <div class="service__icon">⚙️</div>
+          <h3>Manutenção preventiva</h3>
+          <p>Revisões periódicas que evitam paradas de produção e aumentam a vida útil dos equipamentos.</p>
+        </article>
+        <article class="service">
+          <div class="service__icon">🚨</div>
+          <h3>Manutenção corretiva</h3>
+          <p>Atendimento rápido para diagnóstico e reparo de falhas elétricas em ambientes industriais.</p>
+        </article>
+        <article class="service">
+          <div class="service__icon">📋</div>
+          <h3>Laudos e adequação NR-10</h3>
+          <p>Documentação técnica, prontuário das instalações e adequação às normas regulamentadoras.</p>
+        </article>
+        <article class="service">
+          <div class="service__icon">🔌</div>
+          <h3>Automação e comandos</h3>
+          <p>Contatores, relés, inversores e sistemas de comando para processos industriais.</p>
+        </article>
+        <article class="service">
+          <div class="service__icon">🏢</div>
+          <h3>Predial e comercial</h3>
+          <p>Projetos e execuções elétricas para comércios, condomínios e residências de alto padrão.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SOBRE ===================== -->
+  <section class="section section--alt" id="sobre">
+    <div class="container sobre">
+      <div class="sobre__text">
+        <span class="badge badge--dark">Quem somos</span>
+        <h2>JBH Eletricista Industrial LTDA</h2>
+        <p>
+          Somos uma empresa brasileira sediada em <strong>Suzano/SP</strong>, atuando desde <strong>2008</strong>
+          na instalação e manutenção elétrica industrial. Ao longo de mais de 18 anos, construímos uma
+          reputação sólida baseada em três pilares: <strong>segurança, qualidade técnica e atendimento próximo</strong>.
+        </p>
+        <p>
+          Atendemos indústrias, comércios, condomínios e clientes residenciais com soluções completas —
+          do fornecimento de materiais elétricos à execução de projetos e manutenção continuada.
+        </p>
+
+        <dl class="company-data">
+          <div><dt>Razão Social</dt><dd>Jbh Eletricista Industrial LTDA</dd></div>
+          <div><dt>CNPJ</dt><dd>09.488.740/0001-93</dd></div>
+          <div><dt>Inscrição Estadual (SP)</dt><dd>672.198.629.111</dd></div>
+          <div><dt>Data de Abertura</dt><dd>17/03/2008</dd></div>
+          <div><dt>Porte</dt><dd>Micro Empresa</dd></div>
+          <div><dt>Natureza Jurídica</dt><dd>Sociedade Empresária Limitada</dd></div>
+          <div><dt>CNAE Principal</dt><dd>43.21-5-00 — Instalação e manutenção elétrica</dd></div>
+        </dl>
+      </div>
+
+      <aside class="sobre__card">
+        <h3>📍 Onde estamos</h3>
+        <p>
+          Rua Maria Edvan de Oliveira Inacio, 162<br />
+          Complemento: Setor Manutencao<br />
+          Bairro: Vila Sol Nascente<br />
+          CEP: 08676-310<br />
+          Suzano — São Paulo
+        </p>
+        <hr />
+        <h3>📞 Contato</h3>
+        <p>
+          Telefone: <a href="tel:+551147474932">(11) 4747-4932</a><br />
+          E-mail: <a href="mailto:felix.oliveira@hospitalsaosebastiao.com.br">felix.oliveira@hospitalsaosebastiao.com.br</a>
+        </p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ===================== CONTATO ===================== -->
+  <section class="section" id="contato">
+    <div class="container contato">
+      <header class="section__head">
+        <h2>Solicite um orçamento</h2>
+        <p>Preencha o formulário e retornamos em até 24h úteis.</p>
+      </header>
+
+      <form class="form" id="contactForm" novalidate>
+        <div class="form__row">
+          <label>
+            <span>Nome *</span>
+            <input type="text" name="nome" required minlength="3" autocomplete="name" />
+          </label>
+          <label>
+            <span>E-mail *</span>
+            <input type="email" name="email" required autocomplete="email" />
+          </label>
+        </div>
+        <div class="form__row">
+          <label>
+            <span>Telefone / WhatsApp *</span>
+            <input type="tel" name="telefone" required autocomplete="tel" placeholder="(11) 99999-9999" />
+          </label>
+          <label>
+            <span>Assunto</span>
+            <select name="assunto">
+              <option>Orçamento de produtos</option>
+              <option>Instalação elétrica</option>
+              <option>Manutenção preventiva</option>
+              <option>Manutenção corretiva</option>
+              <option>Laudo / NR-10</option>
+              <option>Outro</option>
+            </select>
+          </label>
+        </div>
+        <label>
+          <span>Mensagem *</span>
+          <textarea name="mensagem" rows="5" required minlength="10"></textarea>
+        </label>
+        <button type="submit" class="btn btn--primary">Enviar solicitação</button>
+        <p class="form__feedback" id="formFeedback" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="#top" class="logo logo--light">
+          <span class="logo__mark">⚡</span>
+          <span class="logo__text"><strong>JBH</strong><small>Eletricista Industrial</small></span>
+        </a>
+        <p class="footer__about">
+          Instalação e manutenção elétrica industrial. Suzano/SP — desde 2008.
+        </p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#top">Início</a></li>
+          <li><a href="#categorias">Categorias</a></li>
+          <li><a href="#produtos">Produtos</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Institucional</h4>
+        <ul>
+          <li><a href="#privacidade" id="openPrivacy">Política de Privacidade</a></li>
+          <li><a href="#contato">Fale conosco</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li>📞 (11) 4747-4932</li>
+          <li>✉️ felix.oliveira@hospitalsaosebastiao.com.br</li>
+          <li>📍 Suzano — SP</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <span>© <span id="year"></span> JBH Eletricista Industrial LTDA — CNPJ 09.488.740/0001-93</span>
+        <span>Feito com ⚡ em Suzano/SP</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== CARRINHO (SIDEBAR) ===================== -->
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="cart" id="cart" aria-hidden="true" aria-label="Carrinho de compras">
+    <header class="cart__head">
+      <h2>Seu carrinho</h2>
+      <button class="icon-btn" id="cartClose" aria-label="Fechar carrinho">✕</button>
+    </header>
+    <div class="cart__items" id="cartItems">
+      <p class="cart__empty">Seu carrinho está vazio.</p>
+    </div>
+    <footer class="cart__foot">
+      <div class="cart__total">
+        <span>Total</span>
+        <strong id="cartTotal">R$ 0,00</strong>
+      </div>
+      <a href="#contato" class="btn btn--primary btn--full" id="cartCheckout">Finalizar via orçamento</a>
+    </footer>
+  </aside>
+
+  <!-- ===================== MODAL PRIVACIDADE ===================== -->
+  <div class="modal" id="privacyModal" hidden role="dialog" aria-modal="true" aria-labelledby="privacyTitle">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__panel" role="document">
+      <header class="modal__head">
+        <h2 id="privacyTitle">Política de Privacidade</h2>
+        <button class="icon-btn" aria-label="Fechar" data-close-modal>✕</button>
+      </header>
+      <div class="modal__body">
+
+        <p class="modal__updated"><strong>Última atualização:</strong> <span id="privacyDate"></span></p>
+
+        <h3>1. Introdução</h3>
+        <p>
+          A <strong>JBH Eletricista Industrial LTDA</strong>, inscrita no CNPJ sob o nº 09.488.740/0001-93,
+          com sede na Rua Maria Edvan de Oliveira Inacio, 162, Setor Manutencao, Vila Sol Nascente,
+          Suzano/SP, CEP 08676-310, doravante denominada <strong>"JBH"</strong>, <strong>"nós"</strong> ou
+          <strong>"Controlador"</strong>, está comprometida com a proteção dos dados pessoais de seus clientes,
+          visitantes, parceiros e usuários deste website.
+        </p>
+        <p>
+          Esta Política de Privacidade tem por objetivo explicar, de forma clara e transparente, como coletamos,
+          utilizamos, armazenamos, compartilhamos e protegemos as informações dos usuários, em conformidade com:
+        </p>
+        <ul>
+          <li><strong>Lei Geral de Proteção de Dados Pessoais (LGPD)</strong> — Lei nº 13.709/2018;</li>
+          <li><strong>Marco Civil da Internet</strong> — Lei nº 12.965/2014;</li>
+          <li>Demais normas brasileiras aplicáveis à proteção da privacidade e dos dados pessoais.</li>
+        </ul>
+        <p>
+          Ao navegar e utilizar os serviços deste site, você declara ter lido, compreendido e concordado com os
+          termos desta Política. Caso não concorde, recomendamos que não utilize o site.
+        </p>
+
+        <h3>2. Definições</h3>
+        <ul>
+          <li><strong>Dados Pessoais:</strong> qualquer informação relacionada a pessoa natural identificada ou identificável.</li>
+          <li><strong>Dados Pessoais Sensíveis:</strong> dados sobre origem racial ou étnica, convicção religiosa, opinião política, saúde, biometria, entre outros previstos na LGPD.</li>
+          <li><strong>Titular:</strong> pessoa natural a quem se referem os dados pessoais.</li>
+          <li><strong>Controlador:</strong> quem toma as decisões referentes ao tratamento de dados pessoais (neste caso, a JBH).</li>
+          <li><strong>Tratamento:</strong> toda operação realizada com dados pessoais (coleta, registro, armazenamento, uso, compartilhamento, exclusão, etc.).</li>
+          <li><strong>Cookies:</strong> pequenos arquivos armazenados no navegador do usuário para coletar dados de navegação.</li>
+        </ul>
+
+        <h3>3. Dados que coletamos</h3>
+        <p>A JBH poderá coletar as seguintes categorias de dados, sempre com finalidade legítima e base legal adequada:</p>
+
+        <h4>3.1 Dados fornecidos diretamente por você</h4>
+        <ul>
+          <li>Nome completo;</li>
+          <li>E-mail;</li>
+          <li>Telefone e/ou WhatsApp;</li>
+          <li>Razão social, CNPJ e dados da empresa (quando aplicável);</li>
+          <li>Endereço de entrega ou de prestação de serviço;</li>
+          <li>Conteúdo das mensagens enviadas pelo formulário de contato.</li>
+        </ul>
+
+        <h4>3.2 Dados coletados automaticamente</h4>
+        <ul>
+          <li>Endereço IP;</li>
+          <li>Data, hora e duração do acesso;</li>
+          <li>Tipo de navegador, dispositivo e sistema operacional;</li>
+          <li>Páginas visitadas, cliques e origem do acesso;</li>
+          <li>Cookies e tecnologias similares.</li>
+        </ul>
+
+        <h4>3.3 Dados de navegação e publicidade</h4>
+        <p>
+          Utilizamos ferramentas como Google Ads, Google Analytics e Meta Ads para medir a performance das nossas
+          campanhas e melhorar a experiência. Essas ferramentas podem coletar dados de navegação por meio de cookies,
+          sempre em conformidade com as políticas dessas plataformas e com a legislação vigente.
+        </p>
+
+        <h3>4. Finalidades do tratamento</h3>
+        <p>Tratamos dados pessoais para as seguintes finalidades:</p>
+        <ol>
+          <li><strong>Atendimento comercial:</strong> responder solicitações, orçamentos e dúvidas;</li>
+          <li><strong>Execução de contratos:</strong> viabilizar a prestação de serviços e a entrega de produtos;</li>
+          <li><strong>Comunicação:</strong> enviar informações sobre pedidos, status de serviços e avisos operacionais;</li>
+          <li><strong>Marketing:</strong> divulgar promoções, lançamentos e conteúdos — sempre com possibilidade de descadastro;</li>
+          <li><strong>Melhoria do site:</strong> analisar métricas de navegação para aprimorar a experiência do usuário;</li>
+          <li><strong>Segurança:</strong> prevenir fraudes, garantir a integridade do site e proteger nossos direitos;</li>
+          <li><strong>Obrigações legais:</strong> cumprir determinações legais, fiscais e regulatórias.</li>
+        </ol>
+
+        <h3>5. Bases legais do tratamento</h3>
+        <p>O tratamento de dados pessoais pela JBH é fundamentado nas seguintes bases legais (art. 7º da LGPD):</p>
+        <ul>
+          <li><strong>Consentimento</strong> — quando o titular manifesta livre e inequivocamente sua concordância;</li>
+          <li><strong>Execução de contrato</strong> — quando necessário para prestação dos serviços;</li>
+          <li><strong>Cumprimento de obrigação legal ou regulatória</strong> — quando exigido por lei;</li>
+          <li><strong>Legítimo interesse</strong> — para fins de melhoria de serviços, segurança e prevenção de fraudes;</li>
+          <li><strong>Exercício regular de direitos</strong> — em processos administrativos ou judiciais.</li>
+        </ul>
+
+        <h3>6. Compartilhamento de dados</h3>
+        <p>A JBH <strong>não vende</strong> dados pessoais. O compartilhamento poderá ocorrer apenas com:</p>
+        <ul>
+          <li><strong>Fornecedores e parceiros</strong> que auxiliam na operação do site, logística, pagamento ou marketing — sempre sob obrigação contratual de confidencialidade;</li>
+          <li><strong>Ferramentas de análise e publicidade</strong> (Google, Meta e similares), conforme as políticas dessas empresas;</li>
+          <li><strong>Autoridades públicas</strong>, quando houver requisição legal, judicial ou administrativa;</li>
+          <li><strong>Parceiros comerciais</strong>, com o consentimento específico do titular, quando aplicável.</li>
+        </ul>
+        <p>Todo compartilhamento é precedido de avaliação de segurança e do cumprimento das obrigações da LGPD.</p>
+
+        <h3>7. Cookies e tecnologias similares</h3>
+        <p>
+          Este site utiliza cookies para melhorar a navegação, medir audiência e personalizar anúncios. Os cookies
+          podem ser classificados em:
+        </p>
+        <ul>
+          <li><strong>Essenciais:</strong> necessários para o funcionamento básico do site;</li>
+          <li><strong>Analíticos:</strong> ajudam a entender como o usuário navega, permitindo melhorias;</li>
+          <li><strong>Publicitários:</strong> usados para mensurar e direcionar campanhas (Google Ads, Meta Ads).</li>
+        </ul>
+        <p>
+          Você pode gerenciar ou desabilitar cookies a qualquer momento nas configurações do seu navegador.
+          A desativação de cookies essenciais pode impactar o funcionamento do site.
+        </p>
+
+        <h3>8. Direitos do titular</h3>
+        <p>Nos termos do art. 18 da LGPD, o titular pode a qualquer momento exercer os seguintes direitos:</p>
+        <ul>
+          <li>Confirmação da existência de tratamento;</li>
+          <li>Acesso aos dados;</li>
+          <li>Correção de dados incompletos, inexatos ou desatualizados;</li>
+          <li>Anonimização, bloqueio ou eliminação de dados desnecessários ou excessivos;</li>
+          <li>Portabilidade dos dados a outro fornecedor;</li>
+          <li>Eliminação dos dados tratados com base no consentimento;</li>
+          <li>Informação sobre as entidades com as quais dados foram compartilhados;</li>
+          <li>Revogação do consentimento;</li>
+          <li>Oposição a tratamentos realizados sem base legal adequada.</li>
+        </ul>
+        <p>
+          Para exercer qualquer desses direitos, o titular pode entrar em contato pelo e-mail
+          <a href="mailto:felix.oliveira@hospitalsaosebastiao.com.br">felix.oliveira@hospitalsaosebastiao.com.br</a>
+          ou pelo telefone <a href="tel:+551147474932">(11) 4747-4932</a>. Responderemos em até 15 dias corridos,
+          conforme prazos legais.
+        </p>
+
+        <h3>9. Armazenamento e segurança</h3>
+        <p>
+          Os dados são armazenados em ambientes seguros, com adoção de medidas técnicas e administrativas
+          apropriadas para proteger contra acessos não autorizados, destruição, perda, alteração, comunicação ou
+          difusão indevida. Entre as medidas adotadas, destacamos:
+        </p>
+        <ul>
+          <li>Controle de acesso restrito a colaboradores autorizados;</li>
+          <li>Uso de conexões seguras (HTTPS) e ferramentas confiáveis;</li>
+          <li>Políticas internas de confidencialidade e treinamento periódico.</li>
+        </ul>
+        <p>
+          Os dados são mantidos pelo tempo necessário às finalidades para as quais foram coletados, respeitando
+          prazos legais e regulatórios aplicáveis. Após esse prazo, os dados são eliminados ou anonimizados.
+        </p>
+
+        <h3>10. Dados de crianças e adolescentes</h3>
+        <p>
+          Este site não se destina a menores de 18 anos e não coletamos intencionalmente dados de crianças ou
+          adolescentes. Caso identifiquemos coleta involuntária, os dados serão eliminados imediatamente.
+        </p>
+
+        <h3>11. Transferência internacional de dados</h3>
+        <p>
+          Alguns serviços utilizados (como Google e Meta) podem processar dados em servidores localizados fora do
+          Brasil. Nesses casos, garantimos que os provedores adotem cláusulas contratuais e padrões de proteção
+          compatíveis com a LGPD.
+        </p>
+
+        <h3>12. Atualizações desta Política</h3>
+        <p>
+          Esta Política pode ser atualizada a qualquer momento, a fim de refletir mudanças legais, técnicas ou
+          operacionais. Recomendamos revisão periódica. A data da última atualização é sempre indicada no topo
+          deste documento.
+        </p>
+
+        <h3>13. Legislação aplicável e foro</h3>
+        <p>
+          Esta Política é regida pelas leis da República Federativa do Brasil. Eventuais controvérsias serão
+          resolvidas no foro da Comarca de <strong>Suzano/SP</strong>, com renúncia a qualquer outro, por mais
+          privilegiado que seja.
+        </p>
+
+        <h3>14. Contato do Encarregado (DPO)</h3>
+        <p>
+          Para dúvidas, solicitações ou reclamações relacionadas à privacidade e proteção de dados, entre em contato:
+        </p>
+        <ul>
+          <li><strong>Controlador:</strong> JBH Eletricista Industrial LTDA — CNPJ 09.488.740/0001-93</li>
+          <li><strong>E-mail:</strong> <a href="mailto:felix.oliveira@hospitalsaosebastiao.com.br">felix.oliveira@hospitalsaosebastiao.com.br</a></li>
+          <li><strong>Telefone:</strong> <a href="tel:+551147474932">(11) 4747-4932</a></li>
+          <li><strong>Endereço:</strong> Rua Maria Edvan de Oliveira Inacio, 162 — Vila Sol Nascente — Suzano/SP — CEP 08676-310</li>
+        </ul>
+
+        <p class="modal__note">
+          <em>Este documento entra em vigor na data de sua publicação no site.</em>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== TOAST ===================== -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
