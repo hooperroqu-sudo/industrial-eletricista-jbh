@@ -1,5 +1,6 @@
 /* =========================================================
    JBH Eletricista Industrial — script.js
+   Alinhado com style.css (fix do modal/overlay)
    ========================================================= */
 (function () {
   'use strict';
@@ -70,17 +71,24 @@
     }
   };
 
+  /* ---------- TOAST ----------
+     O CSS cuida do show/hide via .is-visible.
+     Aqui só alternamos a classe e agendamos a remoção. */
   const toastEl = $('#toast');
   let toastTimer;
   function toast(msg, ms = 2200) {
     if (!toastEl) return;
     toastEl.textContent = msg;
-    toastEl.hidden = false;
-    requestAnimationFrame(() => toastEl.classList.add('is-visible'));
+    toastEl.hidden = false;               // rede de segurança: sem hidden
+    // força reflow para a transição CSS funcionar
+    void toastEl.offsetWidth;
+    toastEl.classList.add('is-visible');
+
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => {
       toastEl.classList.remove('is-visible');
-      setTimeout(() => { toastEl.hidden = true; }, 300);
+      // esconde de fato após a transição
+      setTimeout(() => { toastEl.hidden = true; }, 320);
     }, ms);
   }
 
@@ -234,6 +242,11 @@
     if (totalEl) totalEl.textContent = brl.format(cartTotal());
   }
 
+  /* ---------- OPEN/CLOSE CARRINHO ----------
+     Estado aberto = cart.is-open + overlay visível (sem hidden)
+     Estado fechado = sem .is-open + overlay hidden
+     O CSS tem display:none em .cart por padrão e display:flex
+     em .cart.is-open. O overlay usa [hidden] direto. */
   function openCart() {
     const cart = $('#cart');
     const overlay = $('#overlay');
@@ -256,14 +269,19 @@
 
   /* =========================================================
      MODAL DE PRIVACIDADE
+     Mesma lógica do carrinho: .is-open + hidden sincronizados.
      ========================================================= */
   let lastFocus = null;
 
   function openPrivacy() {
     const modal = $('#privacyModal');
     if (!modal) return;
+
     lastFocus = document.activeElement;
+
+    // Remove hidden E adiciona .is-open
     modal.hidden = false;
+    modal.classList.add('is-open');
     document.body.style.overflow = 'hidden';
 
     // Data formatada pt-BR
@@ -285,8 +303,11 @@
   function closePrivacy() {
     const modal = $('#privacyModal');
     if (!modal) return;
+
+    modal.classList.remove('is-open');
     modal.hidden = true;
     document.body.style.overflow = '';
+
     modal.removeEventListener('keydown', trapFocus);
     if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
   }
@@ -321,7 +342,6 @@
     form.addEventListener('submit', (e) => {
       e.preventDefault();
 
-      // Validação nativa — mensagens claras
       const nome = form.elements.nome;
       const email = form.elements.email;
       const tel = form.elements.telefone;
@@ -368,7 +388,6 @@
       toast('Obrigado pelo contato! Em breve retornamos 🚀');
     });
 
-    // Limpa erros ao digitar
     ['nome', 'email', 'telefone', 'mensagem'].forEach(name => {
       const field = form.elements[name];
       if (field) {
@@ -390,7 +409,6 @@
       hamburger.setAttribute('aria-expanded', String(open));
     });
 
-    // Fecha ao clicar em um link
     nav.addEventListener('click', (e) => {
       if (e.target.tagName === 'A') {
         nav.classList.remove('is-open');
@@ -401,6 +419,8 @@
 
   /* =========================================================
      BUSCA
+     O searchBar usa apenas [hidden] — funciona porque a
+     rede de segurança no CSS garante display:none em [hidden].
      ========================================================= */
   function setupSearch() {
     const toggle = $('#searchToggle');
@@ -438,7 +458,7 @@
      ========================================================= */
   function setupEventDelegation() {
     document.body.addEventListener('click', (e) => {
-      // Categoria → aplica filtro e rola até produtos
+      // Categoria
       const cat = e.target.closest('[data-cat]');
       if (cat) {
         state.filter = cat.dataset.cat;
@@ -505,7 +525,6 @@
     renderProducts();
     updateCartUI();
 
-    // Cabeçalho / nav
     setupNav();
     setupSearch();
     setupForm();
@@ -520,13 +539,13 @@
       document.getElementById('contato')?.scrollIntoView({ behavior: 'smooth' });
     });
 
-    // Modal de privacidade
+    // Modal de privacidade (botão no footer)
     $('#openPrivacy')?.addEventListener('click', (e) => {
       e.preventDefault();
       openPrivacy();
     });
 
-    // ESC fecha carrinho/modal/busca
+    // ESC fecha carrinho / modal / busca
     document.addEventListener('keydown', (e) => {
       if (e.key !== 'Escape') return;
       closeCart();
